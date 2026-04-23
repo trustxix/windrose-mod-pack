@@ -1,6 +1,87 @@
 {
-  "version": "",
-  "timestamp": "",
-  "game_build_id": "",
-  "mods": {}
+  "version": "v20260423-123244",
+  "timestamp": "2026-04-23T16:33:01.078622Z",
+  "game_build_id": "22851825",
+  "mods": {
+    "ExtendedBonfireRadius_5x_P.pak": {
+      "size": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/ExtendedBonfireRadius_5x_P.pak"
+    },
+    "ExtendedBonfireRadius_5x_P.ucas": {
+      "size": 31170,
+      "sha256": "61de0b3de3dbf33cc7e677f282be7e547ea8dcf17a1e0238f49b3507f12f35df",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/ExtendedBonfireRadius_5x_P.ucas"
+    },
+    "ExtendedBonfireRadius_5x_P.utoc": {
+      "size": 649,
+      "sha256": "4a7bf123b85d216108e5554bd1e77394b45224b437687f5055bc45c6421656f4",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/ExtendedBonfireRadius_5x_P.utoc"
+    },
+    "MoreFastTravelPoints_30_P.pak": {
+      "size": 918,
+      "sha256": "ffc14406fc58ce60d1663b3e917b9a64604ea36c202576e82aaa10ec2b2e355a",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreFastTravelPoints_30_P.pak"
+    },
+    "MoreMineralResourcesOther_3h_2x_P.pak": {
+      "size": 54957,
+      "sha256": "5de404402581b9fd8fd71c2ee1b8e1af771b4ae8813c10358bd714b88bc662f6",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreMineralResourcesOther_3h_2x_P.pak"
+    },
+    "MoreMineralResources_3h_2x_P.pak": {
+      "size": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreMineralResources_3h_2x_P.pak"
+    },
+    "MoreMineralResources_3h_2x_P.ucas": {
+      "size": 148706,
+      "sha256": "e13046629354ea396652e2d166fe513b3ad3ff0c116cc4f395a7e7a7c25fcd0b",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreMineralResources_3h_2x_P.ucas"
+    },
+    "MoreMineralResources_3h_2x_P.utoc": {
+      "size": 4257,
+      "sha256": "96313f2dea8d17e1aa125c78bb17d5b8f25d4c819787faee4dede6d9a3b78464",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreMineralResources_3h_2x_P.utoc"
+    },
+    "MoreStamina_2x_P.pak": {
+      "size": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreStamina_2x_P.pak"
+    },
+    "MoreStamina_2x_P.ucas": {
+      "size": 398214,
+      "sha256": "341fe7e1a038f815d69100995cec362fb3f4112b0ec4d693e0f5b64af775aeaa",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreStamina_2x_P.ucas"
+    },
+    "MoreStamina_2x_P.utoc": {
+      "size": 531,
+      "sha256": "3b08c63c58fb9f0ff4b3d38634998c9d99178a1046812a4fb1af1ce4147ec6a8",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreStamina_2x_P.utoc"
+    },
+    "MoreTreeResourcesOther_2x_P.pak": {
+      "size": 73193,
+      "sha256": "b64b4297262af2fe75156b33fcabee17c30f31b4775a466e34372607c3eda72c",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreTreeResourcesOther_2x_P.pak"
+    },
+    "MoreTreeResources_2x_P.pak": {
+      "size": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreTreeResources_2x_P.pak"
+    },
+    "MoreTreeResources_2x_P.ucas": {
+      "size": 309732,
+      "sha256": "707e703fe14746626b6ab717a47f561326145baf8d17aa8f7f63e077f528ff14",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreTreeResources_2x_P.ucas"
+    },
+    "MoreTreeResources_2x_P.utoc": {
+      "size": 5350,
+      "sha256": "7f290d3d1d878f34ab13d8776623148c2f49d7f4e31e767ff87feebe58d02839",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/MoreTreeResources_2x_P.utoc"
+    },
+    "Stack_Size_Changes_x03_P.pak": {
+      "size": 1101237,
+      "sha256": "f0ad16a094fcc2baa659951debb8a000b6b59592ff10c83e50118c82c66b8852",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/Stack_Size_Changes_x03_P.pak"
+    }
+  }
 }
