@@ -1,22 +1,22 @@
 {
-  "version": "v20260423-123244",
-  "timestamp": "2026-04-23T16:33:01.078622Z",
+  "version": "v20260423-202203",
+  "timestamp": "2026-04-24T00:22:07Z",
   "game_build_id": "22851825",
   "mods": {
-    "ExtendedBonfireRadius_5x_P.pak": {
+    "ExtendedBonfireRadius_3x_P.pak": {
       "size": 347,
       "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
-      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/ExtendedBonfireRadius_5x_P.pak"
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-202203/ExtendedBonfireRadius_3x_P.pak"
     },
-    "ExtendedBonfireRadius_5x_P.ucas": {
+    "ExtendedBonfireRadius_3x_P.ucas": {
       "size": 31170,
-      "sha256": "61de0b3de3dbf33cc7e677f282be7e547ea8dcf17a1e0238f49b3507f12f35df",
-      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/ExtendedBonfireRadius_5x_P.ucas"
+      "sha256": "579fb29b992fb58d95efe8ae312dbc2d9f2a4724bbe7d1669ac5f49d463e2d54",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-202203/ExtendedBonfireRadius_3x_P.ucas"
     },
-    "ExtendedBonfireRadius_5x_P.utoc": {
+    "ExtendedBonfireRadius_3x_P.utoc": {
       "size": 649,
-      "sha256": "4a7bf123b85d216108e5554bd1e77394b45224b437687f5055bc45c6421656f4",
-      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-123244/ExtendedBonfireRadius_5x_P.utoc"
+      "sha256": "fff1ab2fb454450e672eb72736008b8f0fb97c00059b9cb9c679806b1b8898fa",
+      "github_url": "https://github.com/trustxix/windrose-mod-pack/releases/download/v20260423-202203/ExtendedBonfireRadius_3x_P.utoc"
     },
     "MoreFastTravelPoints_30_P.pak": {
       "size": 918,
